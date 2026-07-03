@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil Pengumuman Divisi</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="background">
+        <div class="overlay"></div>
+    </div>
+    <!-- Header -->
+    <header>
+        <div class="logo-area">
+            <img src="foto/LOGO POLBAN HD.png" alt="Logo">
+            <div>
+                <h2>BEASISWA EXPO 2026</h2>
+                <p>Pengumuman Kepanitiaan</p>
+            </div>
+        </div>
+    </header>
+    <!-- Card Hasil -->
+    <section class="hasil-card fade" id="pdf-content">  
+
+          <!-- Foto -->
+  <div class="hero-icon">
+    <img id="foto" src="foto/default.jpg" alt="Foto Peserta">
+</div>
+
+        <div class="status">
+            <h1 id="status">
+            SELAMAT
+            </h1>
+            <p>
+                Anda diterima pada kepanitiaan
+            </p>
+            <div class="badge">
+                BEASISWA EXPO 2026
+            </div>
+        </div>
+        <table class="data-table">
+    <tr>
+        <td>Nama</td>
+        <td>:</td>
+        <td id="nama">-</td>
+    </tr>
+    <tr>
+        <td>NIM</td>
+        <td>:</td>
+        <td id="nim">-</td>
+    </tr>
+    <tr>
+        <td>Jabatan</td>
+        <td>:</td>
+        <td id="jabatan">-</td>
+    </tr>
+    <tr>
+        <td>Divisi</td>
+        <td>:</td>
+        <td id="divisi">-</td>
+    </tr>
+    <tr>
+        <td>Link Grup</td>
+        <td>:</td>
+        <td id="link">-</td>
+    </tr>
+    <tr>
+        <td>Tanggal</td>
+        <td>:</td>
+        <td id="tanggal">-</td>
+    </tr>
+</table>
+        <div class="button-group">
+          <button class="btn-print" onclick="kembali()">
+    <i class="fa-solid fa-arrow-left"></i>
+    Kembali
+</button>
+        </div>
+    </section>
+    <footer>
+         © 2026 BEXPO • Pos Ronda Revolusi
+    </footer>
+    <!-- html2pdf -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
